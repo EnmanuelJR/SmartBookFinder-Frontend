@@ -4,8 +4,9 @@ Instalación
 
 Instalar dependencias:
 
-cd smart-book-finder-frontend
 npm install
+npm install -D @playwright/test
+npx playwright install
 
 Ejecución
 
@@ -16,6 +17,7 @@ npm run dev
 Aplicación disponible en:
 
 http://localhost:5173
+
 Pruebas Funcionales
 
 Las pruebas fueron desarrolladas utilizando Playwright.
